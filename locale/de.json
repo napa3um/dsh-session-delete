@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sitzung löschen",
+    "description": "Fügt dem Sitzungsmenü unter „Archivieren“ die Aktion „Sitzung löschen“ hinzu. Nach der Bestätigung werden das gespeicherte Sitzungsprotokoll, ihre Subagenten-Sitzungen, die nur diese genutzten Anhänge und Erinnerungen sowie ihre zwischengespeicherten Datensätze dauerhaft entfernt; nichts lässt sich wiederherstellen oder erneut öffnen. Die gerade angezeigte Sitzung und Sitzungen mit laufender Arbeit können nicht gelöscht werden — wechseln Sie zuerst zu einer anderen Sitzung."
+  }
+}

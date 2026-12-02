@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Eliminar sesión",
+    "description": "Añade la acción Eliminar sesión al menú de la sesión, debajo de Archivar. Tras confirmar, se eliminan de forma permanente el registro de la sesión, sus sesiones de subagente, los adjuntos y recordatorios que solo ellas usaban y sus registros en caché; nada se puede restaurar ni reabrir. No se pueden eliminar la sesión que está viendo ni una sesión con trabajo en curso: cambie antes a otra sesión."
+  }
+}

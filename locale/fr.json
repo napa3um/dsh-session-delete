@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Supprimer une session",
+    "description": "Ajoute l’action Supprimer la session au menu de la session, sous Archiver. Après confirmation, le journal de la session, ses sessions de sous-agent, les pièces jointes et rappels que seules celles-ci utilisaient, ainsi que leurs enregistrements en cache sont définitivement supprimés : ni restauration ni réouverture. La session que vous consultez et toute session ayant encore du travail en cours ne peuvent pas être supprimées ; ouvrez d’abord une autre session."
+  }
+}

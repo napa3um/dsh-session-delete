@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Excluir sessão",
+    "description": "Adiciona a ação Excluir sessão ao menu da sessão, abaixo de Arquivar. Após a confirmação, o registro armazenado da sessão, suas sessões de subagente, os anexos e lembretes usados somente por elas e seus registros em cache são removidos permanentemente; nada pode ser restaurado ou reaberto. A sessão em exibição e qualquer sessão com trabalho em andamento não podem ser excluídas — mude para outra sessão primeiro."
+  }
+}

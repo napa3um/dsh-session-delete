@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete session",
+    "description": "Adds a Delete action to the Session menu below Archive. Delete asks for confirmation, then permanently removes the stored Session log, its subagent sessions, the attachments and reminders only they used, and their cached records, so nothing can be restored or reopened. The Session you are viewing, and any Session still running work, cannot be deleted — switch to another Session first."
+  }
+}
